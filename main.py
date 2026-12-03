@@ -1,3 +1,16 @@
+"""
+Chemical Stiochiometry & Reaction Assistant
+-------------------------------------------------------------------------------------
+Advanced Coding Techniques Used (Beyond CISC 108 Scope):
+1. Dictionaries & '.get()' (in "ATOMIC_MASSES" & "parse_atom_counts"):
+   - Maps element symbols to atomic masses and counts atoms per element in O(1) time.
+2. Stack-Based Parentheses Parsing (in "parse_atom_counts"):
+   - Uses a list of dictionaries as a stack ('append' & 'pop') to multiply
+     grouped polyatomic ions like Ca(OH)2 by their subscripts.
+3. Arbitrary Keyword Arguments ('**kwargs' in "mass_save"):
+   - Collects dynamically generated 'TextBox' fields into a
+     dictionary to handle equations with a variable number of substances.
+"""
 from dataclasses import dataclass, field
 from drafter import *
 
